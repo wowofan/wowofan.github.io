@@ -24,6 +24,26 @@ This page tracks all changes made to the wiki.
 - 创建基本结构，包括 index.md 和 log.md
 </div>
 
+## [2026-04-22] ingest | Payment Industry Knowledge Building
+
+- Added new topic: Payment Industry (支付行业)
+- Created source page: Angeful Hotel Franchise Fund Settlement Management Solution
+- Created concept pages: Payment Split, Fund Collection, B2B Entrusted Deduction
+- Created entity page: Angeful (安即富)
+- Created synthesis page: Hotel Industry Payment Challenges
+- Updated main index.md with payment industry links
+
+<div class="zh-trans">
+## [2026-04-22] ingest | 支付行业知识构建
+
+- 添加新主题：支付行业
+- 创建源文件页面：安即富连锁酒店加盟资金结算管理解决方案
+- 创建概念页面：支付分账、资金归集、B2B委托代扣
+- 创建实体页面：安即富
+- 创建综合页面：酒店行业支付挑战
+- 更新主页 index.md 添加支付行业链接
+</div>
+
 ---
 
 *This log is auto-updated by the LLM Wiki skill.*
