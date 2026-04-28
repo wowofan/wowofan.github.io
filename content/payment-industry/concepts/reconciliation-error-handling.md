@@ -143,5 +143,7 @@ Reconciliation error handling is the process of identifying, categorizing, and r
 
 - [[payment-industry/concepts/financial-reconciliation|Financial Reconciliation (财务对账)]]
 - [[payment-industry/concepts/accounting-system|Accounting System (账务系统)]]
+- [[payment-industry/concepts/error-account-processing|Error Account Processing (差错账处理)]]
 - [[payment-industry/concepts/clearing-system|Clearing System (清分系统)]]
 - [[payment-industry/sources/financial-reconciliation-secrets|Source: Financial Reconciliation Deep Dive]]
+- [[payment-industry/sources/error-account-processing-source|Source: Error Account Processing Procedures]]

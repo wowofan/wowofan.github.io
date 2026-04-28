@@ -49,6 +49,7 @@ The processes of moving and reconciling funds between parties, including:
 - [[payment-industry/concepts/accounting-system|Accounting System (账务系统)]] — accounting generation, bilateral reconciliation, error handling
 - [[payment-industry/concepts/financial-reconciliation|Financial Reconciliation (财务对账)]] — three types of reconciliation, e-commerce reconciliation design
 - [[payment-industry/concepts/reconciliation-error-handling|Reconciliation Error Handling (差错处理)]] — long/short/inconsistent error types and resolution
+- [[payment-industry/concepts/error-account-processing|Error Account Processing (差错账处理)]] — same-day reverse, single-side write-off, next-day correction procedures
 - [[payment-industry/concepts/clearing-system|Clearing System (清分系统)]] — fee calculation, reconciliation, settlement file generation
 - [[payment-industry/concepts/fund-collection|Fund Collection]] from multiple accounts
 - [[payment-industry/concepts/payment-split|Payment Split]] for multi-party distributions
@@ -59,6 +60,7 @@ The processes of moving and reconciling funds between parties, including:
 - [[payment-industry/concepts/accounting-system|账务系统]] — 账务生成、双向对账、差错处理
 - [[payment-industry/concepts/financial-reconciliation|财务对账]] — 三种对账类型、电商对账模块设计
 - [[payment-industry/concepts/reconciliation-error-handling|差错处理]] — 长款/短款/数据不一致差错类型及处理
+- [[payment-industry/concepts/error-account-processing|差错账处理]] — 当日反交易、单边抹账、隔日冲正操作规程
 - [[payment-industry/concepts/clearing-system|清分系统]] — 手续费计算、对账、结算流水生成
 - [[payment-industry/concepts/fund-collection|从多个账户资金归集]]
 - [[payment-industry/concepts/payment-split|多方分配的支付分账]]
@@ -220,11 +222,13 @@ This wiki draws from various sources including:
 - [[payment-industry/sources/ping++-payment-architecture|Ping++ Payment System Architecture Lecture]] by Ye Boguang (2026)
 - [[payment-industry/sources/angeful-hotel-settlement-solution|Angeful Hotel Franchise Fund Settlement Management Solution]] (2026)
 - [[payment-industry/sources/financial-reconciliation-secrets|Financial Reconciliation Deep Dive]] (2026)
+- [[payment-industry/sources/error-account-processing-source|Error Account Processing Procedures]] (2026)
 
 <div class="zh-trans">**最近来源：**
 - [[payment-industry/sources/ping++-payment-architecture|Ping++支付系统架构详述]] 叶波光（2026）
 - [[payment-industry/sources/angeful-hotel-settlement-solution|安即富连锁酒店加盟资金结算管理解决方案]]（2026）
-- [[payment-industry/sources/financial-reconciliation-secrets|财务对账深度解析]]（2026）</div>
+- [[payment-industry/sources/financial-reconciliation-secrets|财务对账深度解析]]（2026）
+- [[payment-industry/sources/error-account-processing-source|差错账处理操作规程]]（2026）</div>
 
 ## How to Navigate
 

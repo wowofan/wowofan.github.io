@@ -108,5 +108,33 @@ This page tracks all changes made to the wiki.
 
 ---
 
+## [2026-04-28] ingest | Error Account Processing Procedures
+
+- Saved raw document: Error Account Processing (差错帐处理)
+- Created source page: [[payment-industry/sources/error-account-processing-source|Error Account Processing Procedures]]
+- Created concept page:
+  - [[payment-industry/concepts/error-account-processing|Error Account Processing (差错账处理)]] — same-day reverse transaction, same-day single-side write-off, next-day correction; full business validation rules, system data impact, mutual exclusion constraints
+- Updated existing pages with cross-links:
+  - [[payment-industry/concepts/accounting-system|Accounting System]] — added link to error account processing
+  - [[payment-industry/concepts/reconciliation-error-handling|Reconciliation Error Handling]] — added link to error account processing
+- Updated overview.md with new concept and source
+- Updated index.md with new concept and source entries
+
+<div class="zh-trans">
+## [2026-04-28] ingest | 差错账处理操作规程
+
+- 保存原始文档：差错帐处理
+- 创建源文件页面：差错账处理操作规程
+- 创建概念页面：
+  - 差错账处理 — 当日反交易、当日单边抹账、隔日冲正；完整业务校验规则、系统数据反映、互斥约束
+- 更新现有页面交叉链接：
+  - 账务系统 — 添加差错账处理链接
+  - 差错处理 — 添加差错账处理链接
+- 更新 overview.md 添加新概念和来源
+- 更新 index.md 添加新概念和来源条目
+</div>
+
+---
+
 *This log is auto-updated by the LLM Wiki skill.*
 <div class="zh-trans">*此日志由 LLM Wiki 技能自动更新。*</div>

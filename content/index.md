@@ -40,6 +40,7 @@ Explore the wiki by topic:
 - [[payment-industry/concepts/accounting-system|Accounting System]] (账务系统)
 - [[payment-industry/concepts/financial-reconciliation|Financial Reconciliation]] (财务对账)
 - [[payment-industry/concepts/reconciliation-error-handling|Reconciliation Error Handling]] (差错处理)
+- [[payment-industry/concepts/error-account-processing|Error Account Processing]] (差错账处理)
 - [[payment-industry/concepts/clearing-system|Clearing System]] (清分系统)
 - [[payment-industry/concepts/payment-security|Payment Security]] (支付安全)
 - [[payment-industry/concepts/payment-split|Payment Split]] (支付分账)
@@ -55,6 +56,7 @@ Explore the wiki by topic:
 - [[payment-industry/sources/ping++-payment-architecture|Ping++ Payment System Architecture Lecture]]
 - [[payment-industry/sources/angeful-hotel-settlement-solution|Angeful Hotel Settlement Solution]]
 - [[payment-industry/sources/financial-reconciliation-secrets|Financial Reconciliation Deep Dive]]
+- [[payment-industry/sources/error-account-processing-source|Error Account Processing Procedures]]
 
 **Case Study:**
 - [[payment-industry/synthesis/hotel-industry-payment-challenges|Hotel Industry Payment Challenges]]
