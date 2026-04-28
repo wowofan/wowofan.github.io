@@ -194,5 +194,35 @@ This page tracks all changes made to the wiki.
 
 ---
 
+## [2026-04-28] ingest | Fund Settlement Compliance (资金结算合规)
+
+- Created concept page: Fund Settlement Compliance — regulatory environment (PBOC supervision, E-commerce Law), market demand (platform pain points, merchant trust), business scenarios (B2B2C, B2C2C, S2B2C, recharge/deposit), compliance solutions (bank escrow accounts, combined payment, order split payment), solution selection framework
+- Updated cross-links in existing pages:
+  - Payment Split — added Fund Settlement Compliance link
+  - Financial Reconciliation — added Fund Settlement Compliance link
+  - Reconciliation Center — added Fund Settlement Compliance link
+  - Clearing System — added Fund Settlement Compliance link
+  - Accounting System — added Fund Settlement Compliance link
+  - Mix System — added Fund Settlement Compliance link
+- Updated overview.md in fund settlement chapter
+- Updated index.md in key concepts list
+
+<div class="zh-trans">
+## [2026-04-28] ingest | Fund Settlement Compliance (资金结算合规)
+
+- 创建概念页面：资金结算合规 — 监管环境（央行监管、电子商务法）、市场需求（平台痛点、商户信任）、业务场景（B2B2C、B2C2C、S2B2C、充值/押金）、合规方案（银行资金存管、合单支付、订单分账）、方案选择框架
+- 更新现有页面交叉链接：
+  - 支付分账 — 添加资金结算合规链接
+  - 财务对账 — 添加资金结算合规链接
+  - 对账中心 — 添加资金结算合规链接
+  - 清分系统 — 添加资金结算合规链接
+  - 账务系统 — 添加资金结算合规链接
+  - Mix系统 — 添加资金结算合规链接
+- 更新 overview.md 在资金结算章节
+- 更新 index.md 在关键概念列表
+</div>
+
+---
+
 *This log is auto-updated by the LLM Wiki skill.*
 <div class="zh-trans">*此日志由 LLM Wiki 技能自动更新。*</div>

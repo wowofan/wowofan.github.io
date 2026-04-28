@@ -98,6 +98,7 @@ Use **incremental retry intervals** (递增时间重试) rather than fixed retry
 
 ## Related Links
 
+- [[payment-industry/concepts/fund-settlement-compliance|Fund Settlement Compliance (资金结算合规)]]
 - [[payment-industry/concepts/mix-system|Mix System (Mix系统)]] — clearing command processing
 - [[payment-industry/concepts/reconciliation-center|Reconciliation Center (对账中心)]]
 - [[payment-industry/concepts/financial-reconciliation|Financial Reconciliation (财务对账)]]

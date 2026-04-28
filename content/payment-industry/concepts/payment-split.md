@@ -103,6 +103,7 @@ Payment split is commonly used in:
 
 ## Related Links
 
+- [[payment-industry/concepts/fund-settlement-compliance|Fund Settlement Compliance (资金结算合规)]]
 - [[payment-industry/concepts/payment-architecture|Payment Architecture (支付系统架构)]]
 - [[payment-industry/concepts/accounting-system|Accounting System (账务系统)]]
 - [[payment-industry/concepts/fund-collection|Fund Collection (资金归集)]]

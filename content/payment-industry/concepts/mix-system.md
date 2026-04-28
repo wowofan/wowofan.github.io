@@ -398,6 +398,7 @@ Custom implementations for specific business requirements.
 
 ## Related Links
 
+- [[payment-industry/concepts/fund-settlement-compliance|Fund Settlement Compliance (资金结算合规)]] — regulatory requirements
 - [[payment-industry/concepts/payment-architecture|Payment Architecture (支付系统架构)]] — overall system design
 - [[payment-industry/concepts/payment-gateway|Payment Gateway (支付网关)]] — API gateway design
 - [[payment-industry/concepts/reconciliation-center|Reconciliation Center (对账中心)]] — clearing and reconciliation
