@@ -145,3 +145,9 @@ See: [[payment-industry/concepts/payment-split|Payment Split]]
 
 *Last updated: 2026-04-22*
 <div class="zh-trans">*最后更新：2026-04-22*</div>
+
+## Related Links
+
+- [[payment-industry/concepts/payment-architecture|Payment Architecture (支付系统架构)]]
+- [[payment-industry/concepts/accounting-system|Accounting System (账务系统)]]
+- [[payment-industry/concepts/payment-split|Payment Split (支付分账)]]

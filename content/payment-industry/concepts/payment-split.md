@@ -100,3 +100,9 @@ Payment split is commonly used in:
 - [[payment-industry/concepts/fund-collection|资金归集]]
 - [[payment-industry/concepts/b2b-entrusted-deduction|B2B委托代扣]]
 - [[payment-industry/concepts/payment-gateway|支付网关]]</div>
+
+## Related Links
+
+- [[payment-industry/concepts/payment-architecture|Payment Architecture (支付系统架构)]]
+- [[payment-industry/concepts/accounting-system|Accounting System (账务系统)]]
+- [[payment-industry/concepts/fund-collection|Fund Collection (资金归集)]]

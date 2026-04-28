@@ -11,23 +11,29 @@ The payment industry encompasses the technologies, processes, and institutions t
 
 ## Key Areas
 
-### 1. Payment Processing
+### 1. Payment Processing & Architecture
 
 The fundamental mechanisms for accepting and processing payments, including:
 
 <div class="zh-trans">## 关键领域
 
-### 1. 支付处理
+### 1. 支付处理与架构
 
 接受和处理支付的基本机制，包括：</div>
 
-- Payment gateways and processors
+- [[payment-industry/concepts/payment-architecture|Payment Architecture (支付系统架构)]] — system design principles
+- [[payment-industry/concepts/payment-flow|Payment Flow (支付流程)]] — standard transaction lifecycle
+- [[payment-industry/concepts/payment-gateway|Payment Gateway (支付网关)]] — API gateway design
+- [[payment-industry/concepts/payment-routing|Payment Routing (支付路由)]] — channel selection strategies
 - Card networks and acquiring banks
 - Digital wallets and mobile payments
 - Cross-border payment solutions
 
 <div class="zh-trans">
-- 支付网关和处理商
+- [[payment-industry/concepts/payment-architecture|支付系统架构]] — 系统设计原则
+- [[payment-industry/concepts/payment-flow|支付流程]] — 标准交易生命周期
+- [[payment-industry/concepts/payment-gateway|支付网关]] — API网关设计
+- [[payment-industry/concepts/payment-routing|支付路由]] — 渠道选择策略
 - 卡网络和收单银行
 - 数字钱包和移动支付
 - 跨境支付解决方案</div>
@@ -40,12 +46,14 @@ The processes of moving and reconciling funds between parties, including:
 
 在各方之间转移和对账资金的流程，包括：</div>
 
+- [[payment-industry/concepts/accounting-system|Accounting System (账务系统)]] — accounting generation, bilateral reconciliation, error handling
 - [[payment-industry/concepts/fund-collection|Fund Collection]] from multiple accounts
 - [[payment-industry/concepts/payment-split|Payment Split]] for multi-party distributions
 - Automated reconciliation systems
 - Real-time settlement vs. batch processing
 
 <div class="zh-trans">
+- [[payment-industry/concepts/accounting-system|账务系统]] — 账务生成、双向对账、差错处理
 - [[payment-industry/concepts/fund-collection|从多个账户资金归集]]
 - [[payment-industry/concepts/payment-split|多方分配的支付分账]]
 - 自动化对账系统
@@ -150,13 +158,38 @@ Increasing focus on:
 - 数据保护和隐私
 - 跨境支付法规</div>
 
+### 5. Payment Risk & Security
+
+Risk management and security measures across the payment lifecycle:
+
+<div class="zh-trans">### 5. 支付风控与安全
+
+支付全生命周期的风险管理和安全措施：</div>
+
+- [[payment-industry/concepts/payment-risk-control|Payment Risk Control (支付风控)]] — pre/in/post-transaction risk management
+- [[payment-industry/concepts/payment-security|Payment Security (支付安全)]] — data protection, encryption, anti-tampering
+
+<div class="zh-trans">
+- [[payment-industry/concepts/payment-risk-control|支付风控]] — 事前/事中/事后风险管理
+- [[payment-industry/concepts/payment-security|支付安全]] — 数据保护、加密、防篡改</div>
+
 ## Key Companies
 
 - [[payment-industry/entities/angeful|Angeful (安即富)]] - Payment solutions for franchise and hospitality industries
+- [[payment-industry/entities/ping++|Ping++]] - Payment aggregation platform and architecture expertise
 
 <div class="zh-trans">## 关键公司
 
-- [[payment-industry/entities/angeful|安即富]] - 面向加盟和酒店行业的支付解决方案</div>
+- [[payment-industry/entities/angeful|安即富]] - 面向加盟和酒店行业的支付解决方案
+- [[payment-industry/entities/ping++|Ping++]] - 聚合支付平台及架构专业经验</div>
+
+## Key People
+
+- [[payment-industry/entities/ye-boguang|Ye Boguang (叶波光)]] - Senior Technical Director at Ping++, payment architecture expert
+
+<div class="zh-trans">## 关键人物
+
+- [[payment-industry/entities/ye-boguang|叶波光]] - Ping++高级技术总监，支付架构专家</div>
 
 ## Knowledge Sources
 
@@ -177,11 +210,13 @@ This wiki draws from various sources including:
 - 监管指南和合规文档
 - 技术规范和API文档</div>
 
-**Recent Source:**
-[[payment-industry/sources/angeful-hotel-settlement-solution|Angeful Hotel Franchise Fund Settlement Management Solution]] (2026)
+**Recent Sources:**
+- [[payment-industry/sources/ping++-payment-architecture|Ping++ Payment System Architecture Lecture]] by Ye Boguang (2026)
+- [[payment-industry/sources/angeful-hotel-settlement-solution|Angeful Hotel Franchise Fund Settlement Management Solution]] (2026)
 
 <div class="zh-trans">**最近来源：**
-[[payment-industry/sources/angeful-hotel-settlement-solution|安即富连锁酒店加盟资金结算管理解决方案]]（2026）</div>
+- [[payment-industry/sources/ping++-payment-architecture|Ping++支付系统架构详述]] 叶波光（2026）
+- [[payment-industry/sources/angeful-hotel-settlement-solution|安即富连锁酒店加盟资金结算管理解决方案]]（2026）</div>
 
 ## How to Navigate
 
@@ -201,5 +236,5 @@ This wiki draws from various sources including:
 
 ---
 
-*Last updated: 2026-04-22*
-<div class="zh-trans">*最后更新：2026-04-22*</div>
+*Last updated: 2026-04-28*
+<div class="zh-trans">*最后更新：2026-04-28*</div>

@@ -46,5 +46,38 @@ This page tracks all changes made to the wiki.
 
 ---
 
+## [2026-04-28] ingest | Payment System Architecture (Ping++)
+
+- Saved raw document: Ping++ Ye Boguang Payment System Architecture Lecture
+- Created source page: [[payment-industry/sources/ping++-payment-architecture|Ping++ Payment System Architecture Lecture]]
+- Created concept pages:
+  - [[payment-industry/concepts/payment-architecture|Payment Architecture (支付系统架构)]]
+  - [[payment-industry/concepts/payment-flow|Payment Flow (支付流程)]]
+  - [[payment-industry/concepts/payment-gateway|Payment Gateway (支付网关)]]
+  - [[payment-industry/concepts/payment-routing|Payment Routing (支付路由)]]
+  - [[payment-industry/concepts/payment-risk-control|Payment Risk Control (支付风控)]]
+  - [[payment-industry/concepts/accounting-system|Accounting System (账务系统)]]
+  - [[payment-industry/concepts/payment-security|Payment Security (支付安全)]]
+- Created entity pages:
+  - [[payment-industry/entities/ping++|Ping++]]
+  - [[payment-industry/entities/ye-boguang|Ye Boguang (叶波光)]]
+- Updated existing pages with cross-links
+- Updated overview.md with new sections and entities
+- Updated index.md with complete page listing
+
+<div class="zh-trans">
+## [2026-04-28] ingest | 支付系统架构（Ping++）
+
+- 保存原始文档：Ping++叶波光支付系统架构详述
+- 创建源文件页面：Ping++支付系统架构详述
+- 创建概念页面：支付系统架构、支付流程、支付网关、支付路由、支付风控、账务系统、支付安全
+- 创建实体页面：Ping++、叶波光
+- 更新现有页面的交叉链接
+- 更新overview.md添加新章节和实体
+- 更新index.md完整页面列表
+</div>
+
+---
+
 *This log is auto-updated by the LLM Wiki skill.*
 <div class="zh-trans">*此日志由 LLM Wiki 技能自动更新。*</div>
