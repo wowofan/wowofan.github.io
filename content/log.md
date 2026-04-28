@@ -79,5 +79,34 @@ This page tracks all changes made to the wiki.
 
 ---
 
+## [2026-04-28] ingest | Financial Reconciliation Deep Dive
+
+- Saved raw document: Financial Reconciliation Secrets (财务对账解析)
+- Created source page: [[payment-industry/sources/financial-reconciliation-secrets|Financial Reconciliation Deep Dive]]
+- Created concept pages:
+  - [[payment-industry/concepts/financial-reconciliation|Financial Reconciliation (财务对账)]] — accounting foundations, three reconciliation types, e-commerce module design
+  - [[payment-industry/concepts/reconciliation-error-handling|Reconciliation Error Handling (差错处理)]] — long/short/inconsistent errors, resolution workflows
+  - [[payment-industry/concepts/clearing-system|Clearing System (清分系统)]] — online→clearing→settlement architecture, all-or-nothing settlement
+- Updated existing pages with cross-links:
+  - [[payment-industry/concepts/accounting-system|Accounting System]] — added links to new reconciliation concepts
+- Updated overview.md with new reconciliation/settlement concepts and source
+- Updated index.md with new concept and source entries
+
+<div class="zh-trans">
+## [2026-04-28] ingest | 财务对账深度解析
+
+- 保存原始文档：财务对账的秘密
+- 创建源文件页面：财务对账深度解析
+- 创建概念页面：
+  - 财务对账 — 会计基础、三种对账类型、电商对账模块设计
+  - 差错处理 — 长款/短款/数据不一致差错，处理流程
+  - 清分系统 — 联机→清分→结算架构，整批结算原则
+- 更新现有页面交叉链接：账务系统添加新对账概念链接
+- 更新 overview.md 添加新对账/结算概念和来源
+- 更新 index.md 添加新概念和来源条目
+</div>
+
+---
+
 *This log is auto-updated by the LLM Wiki skill.*
 <div class="zh-trans">*此日志由 LLM Wiki 技能自动更新。*</div>

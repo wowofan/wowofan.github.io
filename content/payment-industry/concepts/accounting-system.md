@@ -98,6 +98,10 @@ Use **incremental retry intervals** (递增时间重试) rather than fixed retry
 
 ## Related Links
 
+- [[payment-industry/concepts/financial-reconciliation|Financial Reconciliation (财务对账)]]
+- [[payment-industry/concepts/reconciliation-error-handling|Reconciliation Error Handling (差错处理)]]
+- [[payment-industry/concepts/clearing-system|Clearing System (清分系统)]]
 - [[payment-industry/concepts/payment-architecture|Payment Architecture (支付架构)]]
 - [[payment-industry/concepts/payment-flow|Payment Flow (支付流程)]]
 - [[payment-industry/concepts/payment-risk-control|Payment Risk Control (支付风控)]]
+- [[payment-industry/sources/financial-reconciliation-secrets|Source: Financial Reconciliation Deep Dive]]
