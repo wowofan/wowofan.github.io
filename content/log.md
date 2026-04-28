@@ -166,5 +166,33 @@ This page tracks all changes made to the wiki.
 
 ---
 
+## [2026-04-28] ingest | Mix System (Mix系统) 清算指令处理
+
+- Created concept page: Mix System — system responsibilities (complex payment channels, transfer/profit sharing), domain model overview (channel types, clearing types, command states), file processing (recharge/return files, parsing, import, reconciliation), business boundary analysis (direct connect, bank async), bank communication front-end
+- Updated cross-links in existing pages:
+  - Payment Architecture — added Mix System link
+  - Payment Gateway — added Mix System link
+  - Reconciliation Center — added Mix System link
+  - Clearing System — added Mix System link
+  - Accounting System — added Mix System link
+- Updated overview.md in payment processing chapter
+- Updated index.md in key concepts list
+
+<div class="zh-trans">
+## [2026-04-28] ingest | Mix System (Mix系统) 清算指令处理
+
+- 创建概念页面：Mix系统 — 系统职责（复杂支付渠道、转账分润）、领域模型总览（渠道类型、清算类型、指令状态）、清算文件处理（充值/充退文件、解析、导入、对账）、业务边界分析（直连模式、网银异步模式）、银行通信前置
+- 更新现有页面交叉链接：
+  - 支付架构 — 添加 Mix系统链接
+  - 支付网关 — 添加 Mix系统链接
+  - 对账中心 — 添加 Mix系统链接
+  - 清分系统 — 添加 Mix系统链接
+  - 账务系统 — 添加 Mix系统链接
+- 更新 overview.md 在支付处理章节
+- 更新 index.md 在关键概念列表
+</div>
+
+---
+
 *This log is auto-updated by the LLM Wiki skill.*
 <div class="zh-trans">*此日志由 LLM Wiki 技能自动更新。*</div>

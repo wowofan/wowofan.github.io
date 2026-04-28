@@ -24,6 +24,7 @@ The fundamental mechanisms for accepting and processing payments, including:
 - [[payment-industry/concepts/payment-architecture|Payment Architecture (支付系统架构)]] — system design principles
 - [[payment-industry/concepts/payment-flow|Payment Flow (支付流程)]] — standard transaction lifecycle
 - [[payment-industry/concepts/payment-gateway|Payment Gateway (支付网关)]] — API gateway design
+- [[payment-industry/concepts/mix-system|Mix System (Mix系统)]] — complex channel processing, clearing commands, system boundaries
 - [[payment-industry/concepts/payment-routing|Payment Routing (支付路由)]] — channel selection strategies
 - Card networks and acquiring banks
 - Digital wallets and mobile payments
@@ -33,6 +34,7 @@ The fundamental mechanisms for accepting and processing payments, including:
 - [[payment-industry/concepts/payment-architecture|支付系统架构]] — 系统设计原则
 - [[payment-industry/concepts/payment-flow|支付流程]] — 标准交易生命周期
 - [[payment-industry/concepts/payment-gateway|支付网关]] — API网关设计
+- [[payment-industry/concepts/mix-system|Mix系统]] — 复杂渠道处理、清算指令、系统边界
 - [[payment-industry/concepts/payment-routing|支付路由]] — 渠道选择策略
 - 卡网络和收单银行
 - 数字钱包和移动支付

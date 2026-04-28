@@ -39,6 +39,7 @@ A complete payment architecture consists of several core subsystems:
 
 - [[payment-industry/concepts/payment-flow|Payment Flow (支付流程)]]
 - [[payment-industry/concepts/payment-gateway|Payment Gateway (支付网关)]]
+- [[payment-industry/concepts/mix-system|Mix System (Mix系统)]] — complex channel processing, clearing commands
 - [[payment-industry/concepts/payment-routing|Payment Routing (支付路由)]]
 - [[payment-industry/concepts/payment-risk-control|Payment Risk Control (支付风控)]]
 - [[payment-industry/concepts/accounting-system|Accounting System (账务系统)]]

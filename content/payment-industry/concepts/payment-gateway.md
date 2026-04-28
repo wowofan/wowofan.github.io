@@ -48,6 +48,7 @@ The ultimate goal of payment gateway design is **cost reduction** — by intelli
 ## Related Links
 
 - [[payment-industry/concepts/payment-architecture|Payment Architecture (支付架构)]]
+- [[payment-industry/concepts/mix-system|Mix System (Mix系统)]] — complex channel processing
 - [[payment-industry/concepts/payment-flow|Payment Flow (支付流程)]]
 - [[payment-industry/concepts/payment-routing|Payment Routing (支付路由)]]
 - [[payment-industry/concepts/payment-security|Payment Security (支付安全)]]

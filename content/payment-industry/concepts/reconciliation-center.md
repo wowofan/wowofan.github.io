@@ -563,6 +563,7 @@ Merchant data - (Merchant has, Backend has not) + (Merchant has not, Backend has
 
 ## Related Links
 
+- [[payment-industry/concepts/mix-system|Mix System (Mix系统)]] — clearing command processing
 - [[payment-industry/concepts/financial-reconciliation|Financial Reconciliation (财务对账)]]
 - [[payment-industry/concepts/accounting-system|Accounting System (账务系统)]]
 - [[payment-industry/concepts/clearing-system|Clearing System (清分系统)]]
