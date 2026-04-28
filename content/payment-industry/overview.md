@@ -46,6 +46,7 @@ The processes of moving and reconciling funds between parties, including:
 
 在各方之间转移和对账资金的流程，包括：</div>
 
+- [[payment-industry/concepts/reconciliation-center|Reconciliation Center (对账中心)]] — clearing reconciliation, reconciliation logic (1:1/M:N/1:M), suspension/write-off, bank balance management
 - [[payment-industry/concepts/accounting-system|Accounting System (账务系统)]] — accounting generation, bilateral reconciliation, error handling
 - [[payment-industry/concepts/financial-reconciliation|Financial Reconciliation (财务对账)]] — three types of reconciliation, e-commerce reconciliation design
 - [[payment-industry/concepts/reconciliation-error-handling|Reconciliation Error Handling (差错处理)]] — long/short/inconsistent error types and resolution
@@ -57,6 +58,7 @@ The processes of moving and reconciling funds between parties, including:
 - Real-time settlement vs. batch processing
 
 <div class="zh-trans">
+- [[payment-industry/concepts/reconciliation-center|对账中心]] — 清算对账、对账逻辑（一对一/多对多/一对多）、挂账/销账、银行余额管理
 - [[payment-industry/concepts/accounting-system|账务系统]] — 账务生成、双向对账、差错处理
 - [[payment-industry/concepts/financial-reconciliation|财务对账]] — 三种对账类型、电商对账模块设计
 - [[payment-industry/concepts/reconciliation-error-handling|差错处理]] — 长款/短款/数据不一致差错类型及处理

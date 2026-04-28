@@ -97,6 +97,7 @@ If any transaction in a channel batch has an error, the entire channel batch is 
 
 ## Related Links
 
+- [[payment-industry/concepts/reconciliation-center|Reconciliation Center (对账中心)]]
 - [[payment-industry/concepts/financial-reconciliation|Financial Reconciliation (财务对账)]]
 - [[payment-industry/concepts/reconciliation-error-handling|Reconciliation Error Handling (差错处理)]]
 - [[payment-industry/concepts/accounting-system|Accounting System (账务系统)]]

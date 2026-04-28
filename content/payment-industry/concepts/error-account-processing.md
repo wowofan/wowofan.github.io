@@ -289,6 +289,7 @@ The three methods have strict mutual exclusion constraints:
 
 ## Related Links
 
+- [[payment-industry/concepts/reconciliation-center|Reconciliation Center (对账中心)]]
 - [[payment-industry/concepts/accounting-system|Accounting System (账务系统)]]
 - [[payment-industry/concepts/financial-reconciliation|Financial Reconciliation (财务对账)]]
 - [[payment-industry/concepts/reconciliation-error-handling|Reconciliation Error Handling (差错处理)]]

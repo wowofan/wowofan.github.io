@@ -37,6 +37,7 @@ Explore the wiki by topic:
 - [[payment-industry/concepts/payment-gateway|Payment Gateway]] (支付网关)
 - [[payment-industry/concepts/payment-routing|Payment Routing]] (支付路由)
 - [[payment-industry/concepts/payment-risk-control|Payment Risk Control]] (支付风控)
+- [[payment-industry/concepts/reconciliation-center|Reconciliation Center]] (对账中心)
 - [[payment-industry/concepts/accounting-system|Accounting System]] (账务系统)
 - [[payment-industry/concepts/financial-reconciliation|Financial Reconciliation]] (财务对账)
 - [[payment-industry/concepts/reconciliation-error-handling|Reconciliation Error Handling]] (差错处理)

@@ -136,5 +136,35 @@ This page tracks all changes made to the wiki.
 
 ---
 
+## [2026-04-28] ingest | Reconciliation Center and Clearing Reconciliation System
+
+- Created concept page:
+  - [[payment-industry/concepts/reconciliation-center|Reconciliation Center (对账中心)]] — clearing reconciliation (fund inflow/outflow), reconciliation logic (1:1/M:N/1:M/internal write-off), transaction flow management (summary confirmation, classification/suspension, write-off confirmation), bank balance management (recording/import/verification), internal account operations, exception data recovery, complete workflow diagram
+- Updated existing pages with cross-links:
+  - [[payment-industry/concepts/financial-reconciliation|Financial Reconciliation]] — added link to reconciliation center
+  - [[payment-industry/concepts/accounting-system|Accounting System]] — added link to reconciliation center
+  - [[payment-industry/concepts/clearing-system|Clearing System]] — added link to reconciliation center
+  - [[payment-industry/concepts/reconciliation-error-handling|Reconciliation Error Handling]] — added link to reconciliation center
+  - [[payment-industry/concepts/error-account-processing|Error Account Processing]] — added link to reconciliation center
+- Updated overview.md with reconciliation center in settlement/reconciliation section
+- Updated index.md with reconciliation center in key concepts list
+
+<div class="zh-trans">
+## [2026-04-28] ingest | 对账中心与清算对账系统
+
+- 创建概念页面：
+  - 对账中心 — 清算对账（资金流入/流出）、对账逻辑（一对一/多对多/一对多/内部流水购销）、交易流管理（汇总确认/分类挂账/销账确认）、银行余额管理（登记/导入/复核）、内部账户操作、异常数据恢复、完整工作流程图
+- 更新现有页面交叉链接：
+  - 财务对账 — 添加对账中心链接
+  - 账务系统 — 添加对账中心链接
+  - 清分系统 — 添加对账中心链接
+  - 差错处理 — 添加对账中心链接
+  - 差错账处理 — 添加对账中心链接
+- 更新 overview.md 在结算/对账章节添加对账中心
+- 更新 index.md 在关键概念列表添加对账中心
+</div>
+
+---
+
 *This log is auto-updated by the LLM Wiki skill.*
 <div class="zh-trans">*此日志由 LLM Wiki 技能自动更新。*</div>
